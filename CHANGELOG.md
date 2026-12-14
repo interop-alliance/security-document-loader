@@ -1,6 +1,6 @@
 # @interop/security-document-loader Changelog
 
-## 10.1.7 - TBD
+## 10.1.7 - 2026-12-14
 
 ### Changed
 - Update to latest data-integrity-core and did:key libraries.
